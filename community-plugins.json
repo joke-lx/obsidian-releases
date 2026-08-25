@@ -48494,5 +48494,12 @@
     "author": "Nontaphat Saksathianpong",
     "description": "Preview and pull files from Google Cloud Storage without changing remote objects. - This plugin has not been manually reviewed by Obsidian staff.",
     "repo": "nontaphat/obsidian-gcs-pull"
+  },
+  {
+    "id": "local-runner",
+    "name": "Local Runner",
+    "author": "On-DevPlan",
+    "description": "Run local shell commands from a sidebar tab with live output (e.g. npm run dev, npx vite).",
+    "repo": "On-DevPlan/ob-ps"
   }
 ]
